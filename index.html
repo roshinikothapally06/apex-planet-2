@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Responsive Contact & To-Do</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <nav class="navbar">
+      <div class="logo">MyWebsite</div><br>
+      <ul class="nav-links">
+        <li><a href="#contact">Contact</a></li>
+        <br>
+        <li><a href="#todo">To-Do List</a></li>
+        <br>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="content-grid">
+    <section id="contact" class="content-section">
+      <h1>Contact Us</h1><br>
+      <form id="contactForm">
+        <input type="text" name="name" placeholder="Your Name" required />
+        <input type="email" name="email" placeholder="Your Email" required />
+        <textarea name="message" placeholder="Your Message" required></textarea>
+        <button type="submit">Send</button>
+      </form>
+    </section>
+
+    <section id="todo" class="content-section">
+      <h2>To-Do List</h2>
+      <div class="todo">
+        <input type="text" id="taskInput" placeholder="Enter a task" />
+        <button id="addTaskBtn">Add Task</button>
+        <ul id="taskList"></ul>
+        
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>.
+</body>
+</html>
+
+
+

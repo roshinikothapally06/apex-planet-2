@@ -1,0 +1,98 @@
+/* Container grid */
+.content-grid {
+  display: grid;
+  grid-template-columns: 200px 1fr; /* Left nav 200px, rest fills */
+  gap: 20px;
+  padding: 20px;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #1e3c72, #2a6ebd);
+  color: white;
+}
+
+/* Navbar styles */
+.navbar {
+  background: rgba(0,0,0,0.2);
+  padding: 20px 15px;
+  border-radius: 8px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start; /* Align nav items left */
+  gap: 20px;
+}
+
+/* Logo "MyWebsite" */
+.logo {
+  font-weight: bold;
+  font-size: 20px;
+  margin-left: 0;       /* Remove any extra left margin */
+  padding-left: 0;      /* Remove padding */
+}
+
+/* Nav links container */
+.nav-links {
+  list-style: none;
+  padding-left: 0;      /* Remove default padding */
+  margin-left: 0;       /* Remove default margin */
+  width: 100%;
+}
+
+/* Each nav link item */
+.nav-links li {
+  margin-bottom: 15px;
+}
+
+/* Nav anchor links */
+.nav-links a {
+  color: purple;
+  text-decoration: underline;
+  padding: 8px 15px;
+  display: inline-block;
+  background: rgba(255, 255, 255, 0.15);
+  border-radius: 5px;
+  width: fit-content;
+  transition: background-color 0.3s;
+  margin-left: 0;        /* Make sure links are not pushed right */
+}
+
+/* Hover effect */
+.nav-links a:hover {
+  background: rgba(255, 255, 255, 0.3);
+}
+
+/* Contact and To-Do forms styling (for completeness) */
+.content-section {
+  background: rgba(255, 255, 255, 0.85);
+  color: #333;
+  padding: 20px;
+  border-radius: 8px;
+}
+
+/* Input and textarea styling */
+input[type="text"],
+input[type="email"],
+textarea {
+  width: 100%;
+  padding: 10px 12px;
+  margin-bottom: 12px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  box-sizing: border-box;
+  font-size: 16px;
+}
+
+/* Buttons */
+button {
+  background-color: #28a745; /* Green */
+  color: white;
+  padding: 10px 0;
+  border: none;
+  border-radius: 6px;
+  width: 100%;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+button:hover {
+  background-color: #218838;
+}
